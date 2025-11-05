@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Company — Home</title>
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="description" content="Your Company — professional services, tailored offers, and great results.">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">Your Company</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" class="cta">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Professional services that move your business forward</h1>
+        <p class="lead">We provide clear, tailored offers for companies of all sizes — strategy, delivery and support.</p>
+        <p><a href="services.html" class="btn">View our services</a> <a href="contact.html" class="btn btn-outline">Get in touch</a></p>
+      </div>
+    </section>
+
+    <section class="services container">
+      <h2>What we offer</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Consulting</h3>
+          <p>Business and technical consulting to align strategy with delivery.</p>
+        </article>
+        <article class="card">
+          <h3>Implementation</h3>
+          <p>Project delivery, integrations and hands-on implementation.</p>
+        </article>
+        <article class="card">
+          <h3>Support</h3>
+          <p>Operational support and managed services to keep things running.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-preview container">
+      <h2>About us</h2>
+      <p>We are a small team focused on delivering measurable results. Learn more about our approach and team on the About page.</p>
+      <p><a href="about.html" class="btn btn-outline">About us</a></p>
+    </section>
+
+    <section class="contact-cta">
+      <div class="container">
+        <h2>Ready to start?</h2>
+        <p>Contact us for a free consultation and a tailored offer.</p>
+        <p><a href="contact.html" class="btn">Contact</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Your Company — All rights reserved.</p>
+      <p><a href="https://github.com/" target="_blank" rel="noopener">Hosted on GitHub Pages</a></p>
+    </div>
+  </footer>
+
+  <script>
+    // small script to show current year and toggle nav on small screens
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const toggle = document.querySelector('.nav-toggle');
+    const nav = document.querySelector('.main-nav');
+    toggle.addEventListener('click', () => {
+      const expanded = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!expanded));
+      nav.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>

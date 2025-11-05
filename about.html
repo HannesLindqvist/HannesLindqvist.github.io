@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — Your Company</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">Your Company</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" class="cta">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>About Your Company</h1>
+    <p>We help businesses solve problems with pragmatic, measurable solutions. Our team has expertise in strategy, implementation and long-term support.</p>
+
+    <h2>Our approach</h2>
+    <ul>
+      <li>Understand the business outcome</li>
+      <li>Design a practical roadmap</li>
+      <li>Deliver with transparency and quality</li>
+    </ul>
+
+    <h2>Team</h2>
+    <p>Small, cross-functional team with deep industry experience.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Your Company</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Services — Your Company</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">Your Company</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" class="cta">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Services</h1>
+    <section>
+      <h2>Consulting</h2>
+      <p>Strategy workshops, audits, and roadmapping to align your initiatives with outcomes.</p>
+    </section>
+
+    <section>
+      <h2>Implementation</h2>
+      <p>Project delivery, technical architecture, integrations and launch support.</p>
+    </section>
+
+    <section>
+      <h2>Support & Operations</h2>
+      <p>Managed services, 24/7 monitoring options, and ongoing improvements.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Your Company</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
